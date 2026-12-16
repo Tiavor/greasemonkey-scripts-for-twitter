@@ -3,6 +3,7 @@
 // @name         X.com - Mouse Drag Image Carousel
 // @namespace    https://x.com/
 // @version      8.0
+// @author       ChatGPT
 // @description  Drag X image carousels with the mouse, just like in the phone app.
 // @include      https://x.com/*
 // @include      https://www.x.com/*
