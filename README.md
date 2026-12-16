@@ -1,4 +1,4 @@
-# greasemonkey-scripts-for-twitter
+# greasemonkey scripts for x/twitter
 I asked ChatGPT to write some scripts to make twitter nicer to use
 I do not claim ownership over anything, I only spent ~2h per script, use them however you like.
 I only tested and created them fore Firefox 160+ and Greasemonkey 4+
