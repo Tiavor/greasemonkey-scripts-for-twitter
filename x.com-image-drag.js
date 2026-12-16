@@ -4,7 +4,7 @@
 // @namespace    https://x.com/
 // @version      8.0
 // @author       ChatGPT
-// @description  Drag X image carousels with the mouse, just like in the phone app.
+// @description  Drag X image carousels with the mouse, just like in the phone app. -> for Firefox, probably doesn't work on Chrome
 // @include      https://x.com/*
 // @include      https://www.x.com/*
 // @grant        none
