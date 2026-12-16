@@ -1,4 +1,4 @@
-<img width="600" height="600" alt="grafik" src="https://github.com/user-attachments/assets/3e831b7f-22dc-4941-93c3-49f984e40da4" /># greasemonkey-scripts-for-twitter
+# greasemonkey-scripts-for-twitter
 I asked ChatGPT to write some scripts to make twitter nicer to use
 I do not claim ownership over anything, I only spent ~2h per script, use them however you like.
 I only tested and created them fore Firefox 160+ and Greasemonkey 4+
